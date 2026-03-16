@@ -16,7 +16,7 @@ const client = new Anthropic()
 const jobs = new Map()
 
 app.use('*', cors({
-  origin: 'http://localhost:5173'
+  origin: '*'
 }))
 
 app.use('/videos/*', serveStatic({ root: './' }))
